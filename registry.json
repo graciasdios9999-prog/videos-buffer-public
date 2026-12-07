@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-07",
-  "animals_used": ["okapi", "cebra", "jirafa", "leopardo"],
-  "themes_used": ["okapi-ituri-mito", "refugio-buscar-no-vacio"],
-  "avoid_next": ["pulpo", "medusa turritopsis", "venus", "burra de balaam", "serpiente de bronce", "esposa de lot", "eliseo", "enoc", "nehemias", "okapi", "cebra", "jirafa", "leopardo"]
+  "animals_used": ["okapi", "cebra", "jirafa", "leopardo", "barreleye", "macropinna microstoma"],
+  "themes_used": ["okapi-ituri-mito", "refugio-buscar-no-vacio", "refugio-vasija-sarepta", "ia-barreleye-frente-cristal"],
+  "avoid_next": ["pulpo", "medusa turritopsis", "venus", "burra de balaam", "serpiente de bronce", "esposa de lot", "eliseo", "enoc", "nehemias", "okapi", "cebra", "jirafa", "leopardo", "barreleye", "macropinna", "sifonoforo como tema principal", "viuda de sarepta", "vasija de harina"]
 }
