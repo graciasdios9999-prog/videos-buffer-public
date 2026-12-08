@@ -12,7 +12,9 @@
     "estomatopodo",
     "camarón mantis",
     "saiga",
-    "saiga tatarica"
+    "saiga tatarica",
+    "aye-aye",
+    "daubentonia madagascariensis"
   ],
   "themes_used": [
     "okapi-ituri-mito",
@@ -22,7 +24,10 @@
     "ia-camaron-mantis-color-golpe",
     "refugio-bartimeo-jerico",
     "ia-saiga-nariz-estepa",
-    "refugio-elias-retama-pan"
+    "refugio-elias-retama-pan",
+    "ia-ayeaye-dedo",
+    "refugio-ana-silencio",
+    "anatomia-lagrimas-manzanilla"
   ],
   "avoid_next": [
     "pulpo",
@@ -54,6 +59,12 @@
     "saiga tatarica",
     "elias bajo la retama",
     "monte de horeb",
-    "silbo apacible"
+    "silbo apacible",
+    "aye-aye",
+    "daubentonia",
+    "ana y samuel",
+    "lagrima emocional",
+    "manzanilla",
+    "jengibre estomago"
   ]
 }
