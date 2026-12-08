@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "animals_used": [
     "okapi",
     "cebra",
@@ -14,7 +14,10 @@
     "saiga",
     "saiga tatarica",
     "aye-aye",
-    "daubentonia madagascariensis"
+    "daubentonia madagascariensis",
+    "moloch horridus",
+    "diablo espinoso",
+    "thorny devil"
   ],
   "themes_used": [
     "okapi-ituri-mito",
@@ -27,7 +30,10 @@
     "refugio-elias-retama-pan",
     "ia-ayeaye-dedo",
     "refugio-ana-silencio",
-    "anatomia-lagrimas-manzanilla"
+    "anatomia-lagrimas-manzanilla",
+    "ia-moloch-agua-capilar",
+    "refugio-simeon-espera",
+    "anatomia-estornudo-sol-pimienta"
   ],
   "avoid_next": [
     "pulpo",
@@ -65,6 +71,15 @@
     "ana y samuel",
     "lagrima emocional",
     "manzanilla",
-    "jengibre estomago"
+    "jengibre estomago",
+    "moloch horridus",
+    "diablo espinoso",
+    "thorny devil",
+    "simeon",
+    "presentacion en el templo",
+    "estornudo fotico",
+    "pimienta negra",
+    "piper nigrum",
+    "reflejo fotico"
   ]
 }
