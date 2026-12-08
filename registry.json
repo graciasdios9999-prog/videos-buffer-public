@@ -17,7 +17,10 @@
     "daubentonia madagascariensis",
     "moloch horridus",
     "diablo espinoso",
-    "thorny devil"
+    "thorny devil",
+    "hoatzin",
+    "opisthocomus hoazin",
+    "hoatzín"
   ],
   "themes_used": [
     "okapi-ituri-mito",
@@ -33,7 +36,10 @@
     "anatomia-lagrimas-manzanilla",
     "ia-moloch-agua-capilar",
     "refugio-simeon-espera",
-    "anatomia-estornudo-sol-pimienta"
+    "anatomia-estornudo-sol-pimienta",
+    "ia-hoatzin-fermento",
+    "refugio-zaqueo-sicomoro",
+    "anatomia-hipo-hinojo"
   ],
   "avoid_next": [
     "pulpo",
@@ -80,6 +86,17 @@
     "estornudo fotico",
     "pimienta negra",
     "piper nigrum",
-    "reflejo fotico"
+    "reflejo fotico",
+    "hoatzin",
+    "opisthocomus",
+    "hoatzín",
+    "zaqueo",
+    "sicomoro",
+    "sycamore fig",
+    "hipo",
+    "singulto",
+    "hinojo",
+    "foeniculum",
+    "diafragma hipo"
   ]
 }
